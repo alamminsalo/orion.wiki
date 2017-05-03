@@ -59,18 +59,20 @@ Configuration All Configurations:
 * General -> Configuration Type: Makefile **
 * NMake -> Include Search Path
 e.g. 
-`C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\include`
-`C:\Program Files (x86)\Microsoft SDKs\Windows\v7.1A\Include`
-`C:\Program Files (x86)\Windows Kits\10\Include\10.0.10150.0\ucrt`
-`i:\qt\5.8\msvc2015_64\include\QtQml`
-`i:\qt\5.8\msvc2015_64\include\QtQuick`
-`i:\qt\5.8\msvc2015_64\include\QtGui`
-`i:\qt\5.8\msvc2015_64\include\QtNetwork`
-`i:\qt\5.8\msvc2015_64\include\QtWidgets`
-`i:\qt\5.8\msvc2015_64\include\QtCore`
-`i:\qt\5.8\msvc2015_64\include\QtWebEngine`
-`i:\qt\5.8\msvc2015_64\include`
-`i:\mpv\include`
+```
+C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\include
+C:\Program Files (x86)\Microsoft SDKs\Windows\v7.1A\Include
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.10150.0\ucrt
+i:\qt\5.8\msvc2015_64\include\QtQml
+i:\qt\5.8\msvc2015_64\include\QtQuick
+i:\qt\5.8\msvc2015_64\include\QtGui
+i:\qt\5.8\msvc2015_64\include\QtNetwork
+i:\qt\5.8\msvc2015_64\include\QtWidgets
+i:\qt\5.8\msvc2015_64\include\QtCore
+i:\qt\5.8\msvc2015_64\include\QtWebEngine
+i:\qt\5.8\msvc2015_64\include
+i:\mpv\include
+```
 
 For Configuration Debug:
 * NMake -> Build Command Line
