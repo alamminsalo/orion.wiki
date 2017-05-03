@@ -8,15 +8,15 @@ But if you want to get it set up manually, here's what I'm using for 64-bit MSVC
 - A .def file for Libmpv suitable for creating the .lib: The mpv.srsfckn.biz Windows builds don't include this, so you'll have to grab the corresponding file from the mpv source, e.g. https://github.com/mpv-player/mpv/blob/v0.25.0/libmpv/mpv.def from v0.25.0 is current; put it in your mpv dir and add a line `EXPORTS` at the top
 - An OpenSSL 1.0.x build from https://slproweb.com/products/Win32OpenSSL.html (64-bit light install https://slproweb.com/download/Win64OpenSSL_Light-1_0_2k.exe, 32-bit would be https://slproweb.com/download/Win32OpenSSL_Light-1_0_2k.exe)
 
-VS components:
+When installing VS, you'll need these components:
 - Programming Languages -> Visual C++ 
-** Common Tools for Visual C++ 2015
-** Windows XP Support for C++
+  * Common Tools for Visual C++ 2015
+  * Windows XP Support for C++
 
-Qt components:
+When installing Qt, you'll need these components:
 - Qt5.8
-** msvc2015
-** Qt WebEngine
+  * msvc2015
+  * Qt WebEngine
 
 My build script, named `build.cmd` and dropped in the source dir:
 
