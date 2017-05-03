@@ -10,46 +10,48 @@ But if you want to get it set up manually, here's what I'm using for 64-bit MSVC
 
 My build script, named `build.cmd` and dropped in the source dir:
 
-`set QTDIR=i:\qt\5.8\msvc2015_64`
-`set MPVDIR=i:\mpv`
-`set SSLDIR=c:\OpenSSL-Win64`
-`rem The Microsoft SDKs are from the Visual Studio 2015 Community install (make sure Windows XP support for C++ is selected)`
-`set SDKDIR=C:\Program Files (x86)\Microsoft SDKs`
-`set WINKITSDIR=C:\Program Files (x86)\Windows Kits`
+```
+set QTDIR=i:\qt\5.8\msvc2015_64
+set MPVDIR=i:\mpv
+set SSLDIR=c:\OpenSSL-Win64
+rem The Microsoft SDKs are from the Visual Studio 2015 Community install (make sure Windows XP support for C++ is selected)
+set SDKDIR=C:\Program Files (x86)\Microsoft SDKs
+set WINKITSDIR=C:\Program Files (x86)\Windows Kits
 
-`set VCINSTALLDIR=C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC`
+set VCINSTALLDIR=C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC
 
-`set VCBINS=%VCINSTALLDIR%\bin\amd64`
+set VCBINS=%VCINSTALLDIR%\bin\amd64
 
-`set PATH=%PATH%;%QTDIR%\bin;%VCBINS%;%SDKDIR%\Windows\v7.1A\Bin`
-`set INCLUDE=%VCINSTALLDIR%\include;%SDKDIR%\Windows\v7.1A\Include;%WINKITSDIR%\10\Include\10.0.10150.0\ucrt;%MPVDIR%\include`
-`set LIB=%QTDIR%\lib;%VCINSTALLDIR%\lib\amd64;%SDKDIR%\Windows\v7.1A\lib\x64;%WINKITSDIR%\10\Lib\10.0.10150.0\ucrt\x64;%MPVDIR%`
+set PATH=%PATH%;%QTDIR%\bin;%VCBINS%;%SDKDIR%\Windows\v7.1A\Bin
+set INCLUDE=%VCINSTALLDIR%\include;%SDKDIR%\Windows\v7.1A\Include;%WINKITSDIR%\10\Include\10.0.10150.0\ucrt;%MPVDIR%\include
+set LIB=%QTDIR%\lib;%VCINSTALLDIR%\lib\amd64;%SDKDIR%\Windows\v7.1A\lib\x64;%WINKITSDIR%\10\Lib\10.0.10150.0\ucrt\x64;%MPVDIR%
 
-`set TARGET=%1`
+set TARGET=%1
 
-`if "%1"=="" (`
-	`echo "specify release or debug"`
-	`exit /b`
-`)`
+if "%1"=="" (
+	echo "specify release or debug"
+	exit /b
+)
 
-`if exist %TARGET%\orion.exe erase %TARGET%\orion.exe`
+if exist %TARGET%\orion.exe erase %TARGET%\orion.exe
 
-`if not exist libs mkdir libs`
+if not exist libs mkdir libs
 
-`copy /y "%MPVDIR%\mpv-1.dll" libs`
-`copy /y "%SSLDIR%\libeay32.dll" libs`
-`copy /y "%SSLDIR%\ssleay32.dll" libs`
+copy /y "%MPVDIR%\mpv-1.dll" libs
+copy /y "%SSLDIR%\libeay32.dll" libs
+copy /y "%SSLDIR%\ssleay32.dll" libs
 
-`lib /def:%MPVDIR%\mpv.def /name:%MPVDIR%\mpv-1.dll /out:%MPVDIR%\mpv.lib /MACHINE:X64 || (pause; exit /b 1)`
+lib /def:%MPVDIR%\mpv.def /name:%MPVDIR%\mpv-1.dll /out:%MPVDIR%\mpv.lib /MACHINE:X64 || (pause; exit /b 1)
 
-`%QTDIR%\bin\qmake orion.pro`
-`"%VCBINS%\nmake" %TARGET% || (pause; exit 1)`
+%QTDIR%\bin\qmake orion.pro
+"%VCBINS%\nmake" %TARGET% || (pause; exit 1)
 
-`%QTDIR%\bin\windeployqt --qmldir src\qml %TARGET%\orion.exe`
+%QTDIR%\bin\windeployqt --qmldir src\qml %TARGET%\orion.exe
 
-`copy /y "libs\mpv-1.dll" %TARGET%`
-`copy /y "libs\ssleay32.dll" %TARGET%`
-`copy /y "libs\libeay32.dll" %TARGET%`
+copy /y "libs\mpv-1.dll" %TARGET%
+copy /y "libs\ssleay32.dll" %TARGET%
+copy /y "libs\libeay32.dll" %TARGET%
+```
 
 My MSVC project settings:
 
