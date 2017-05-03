@@ -18,7 +18,7 @@ When installing Qt, you'll need these components:
   * msvc2015
   * Qt WebEngine
 
-My build script, named `build.cmd` and dropped in the source dir:
+My build script, named `build.cmd` and dropped in the source dir (adjust the variables at the top for your paths):
 
 ```
 set QTDIR=i:\qt\5.8\msvc2015_64
