@@ -65,7 +65,7 @@ copy /y "libs\libeay32.dll" %TARGET%
 
 My MSVC project settings:
 
-Configuration All Configurations:
+Configuration All Configurations**, x64**:
 * General -> Configuration Type: Makefile **
 * NMake -> Include Search Path
 e.g. 
