@@ -16,7 +16,6 @@ When installing VS, you'll need to make sure to select these optional components
 When installing Qt, you'll need to make sure to select these optional components:
 - Qt5.8
   * msvc2015
-  * Qt WebEngine
 
 My build script, named `build.cmd` and dropped in the source dir (adjust the variables at the top for your paths):
 
