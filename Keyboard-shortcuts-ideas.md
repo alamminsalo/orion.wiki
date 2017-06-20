@@ -13,7 +13,7 @@ Presumably we will use Qt infrastructure to implement these that automatically m
   - <kbd>Alt</kbd>+<kbd>F5</kbd> - VODs
   - <kbd>Alt</kbd>+<kbd>F6</kbd> - Watch
   - <kbd>Alt</kbd>+<kbd>F7</kbd> - Settings
-
-
-
-
+- <kbd>Ctrl</kbd>+<kbd>Down</kbd> - Decrease volume
+- <kbd>Ctrl</kbd>+<kbd>Up</kbd> - Increase volume
+- <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Down</kbd> - Mute
+- <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Up</kbd> - Max volume
