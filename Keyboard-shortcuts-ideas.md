@@ -17,3 +17,4 @@ Presumably we will use Qt infrastructure to implement these that automatically m
 - <kbd>Ctrl</kbd>+<kbd>Up</kbd> - Increase volume
 - <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Down</kbd> - Mute
 - <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Up</kbd> - Max volume
+- <kbd>Space</kbd> - Pause/Resume
