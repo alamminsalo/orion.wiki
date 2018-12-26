@@ -18,3 +18,5 @@ Presumably we will use Qt infrastructure to implement these that automatically m
 - <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Down</kbd> - Mute
 - <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Up</kbd> - Max volume
 - <kbd>Space</kbd> - Pause/Resume
+- <kbd>Alt</kbd>+<kbd>c</kbd> - Toggle chat
+- <kbd>Alt</kbd>+<kbd>d</kbd> - Dock/Undock chat
